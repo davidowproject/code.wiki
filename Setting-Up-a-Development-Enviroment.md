@@ -33,3 +33,4 @@ Click the **Install 12 Packages** button, and you will get a screen with Terms a
 
 ![ToS](http://i.imgur.com/2xh6t5i.png)
 
+Click **Install** and be patient; this will take some time. 
