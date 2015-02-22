@@ -6,6 +6,8 @@ This guide will get you set up to develop your Cordova/Phone Gap app on Windows 
 
 You will need to download a few things before we getting going.
 
+[Estimote Plugin for PhoneGap](https://github.com/evothings/phonegap-estimotebeacons)
+
 [Android SDK Tools](http://dl.google.com/android/installer_r24.0.2-windows.exe)
 
 [Node](http://nodejs.org/)
@@ -35,6 +37,8 @@ Click the **Install 12 Packages** button, and you will get a screen with Terms a
 
 Click **Install** and be patient; this will take some time. 
 
-The progress window will let you know when its finished installing the 11 packages we selected. (We excluded Google Glass, remember?) You can close both windows now, Android SDK has been installed.
+The progress window will let you know when its finished installing the 11 packages we selected. (We excluded Google Glass, remember?)
 
 ![asdkDone](http://i.imgur.com/Qu3KkSm.png)
+
+ You can close both windows now, Android SDK has been installed.
