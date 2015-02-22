@@ -27,3 +27,9 @@ Download the Android SDK (may take awhile depending on your connection) and then
 
 We will be installing **Android SDK Platform-Tools**, **Android SDK Build-Tools**, and **Android 4.4.2 (API 19)**
 
+![Selecting Packages](http://i.imgur.com/K2mkEm5.png)
+
+Click the **Install 12 Packages** button, and you will get a screen with Terms and Conditions for each Package. Click each package and accept the terms, but reject the last one which should be Google Glass. We won't be using it.
+
+![ToS](http://i.imgur.com/2xh6t5i.png)
+
