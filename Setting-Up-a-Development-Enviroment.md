@@ -112,4 +112,4 @@ Installing Cordova will make use of NPM and PowerShell.
 
 **BUILD SUCCESSFUL**
 
-6. You just built yourself a nice little Android app. The .apk file can be found inside of **platforms\android\ant-build** Go ahead and install it on your phone and test it out.
+You just built yourself a nice little Android app. The .apk file can be found inside of **platforms\android\ant-build** Go ahead and install it on your phone and test it out.
