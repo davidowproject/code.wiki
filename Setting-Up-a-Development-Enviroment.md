@@ -12,7 +12,18 @@ You will need to download a few things before we getting going.
 
 [Ant](http://apache.petsads.us//ant/binaries/apache-ant-1.9.4-bin.zip)
 
+Java SDK; I'll provide a link later on in the guide, along with more in depth directions on which file to download.
+
 We will also be using Cordova, but it will be installed from the command line later on in the process. 
 
 
+##Step 1: Node.js
+
+First off, we will install Node. Understanding what Node is and how it works isn't important right now, but if you are curious the website has plenty of docs to help you out. For now, just click the big fancy 'INSTALL' button and then run the file once its downloaded. Leave all the settings alone in the setup wizard and let the installer do it's thing. It will prompt you to click 'Finish' once its done. 
+
+##Step 2: Android SDK
+
+Download the Android SDK (may take awhile depending on your connection) and then run the file. Again, we can leave all of the default settings intact. Click 'Finish' and Android SDK Manager will launch.
+
+We will be installing **Android SDK Platform-Tools**, **Android SDK Build-Tools**, and **Android 4.4.2 (API 19)**
 
