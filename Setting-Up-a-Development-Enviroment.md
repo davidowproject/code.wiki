@@ -34,3 +34,7 @@ Click the **Install 12 Packages** button, and you will get a screen with Terms a
 ![ToS](http://i.imgur.com/2xh6t5i.png)
 
 Click **Install** and be patient; this will take some time. 
+
+The progress window will let you know when its finished installing the 11 packages we selected. (We excluded Google Glass, remember?) You can close both windows now, Android SDK has been installed.
+
+![asdkDone](http://i.imgur.com/Qu3KkSm.png)
