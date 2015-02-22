@@ -52,7 +52,7 @@ You will need to accept the licence agreement for Java SDK 8 and the download th
 
 ![Java SDK](http://i.imgur.com/1SIOlDC.png)
 
-Download and run the file, leave all the settings alone, and wait for it to install. It will prompt you to either click **Next Steps** or **Close** when complete. **Close** it down and you're good to go.
+Download and run the file, leave all the settings alone, and wait for it to install. It will prompt you to either click **Next Steps** or **Close** when complete. Click **Close** to complete the installation.
 
 ##Estimote Cordova/PhoneGap plugin
 
@@ -61,3 +61,16 @@ Follow [this link](https://github.com/evothings/phonegap-estimotebeacons) to the
 ![GitDL](http://i.imgur.com/b9iy7rg.png)
 
 For now all you need to do with this is extract it somewhere you will remember.
+
+##Apache Ant
+
+This one might be a little tricky.
+
+-Download the apache-ant-1.9.4.zip file
+-Navigate to your user folder
+-Click on 'Organize' → 'Folder and Search Options' → 'View'.
+-Check 'Show hidden files and folders'.
+-Locate the folder called **AppData**
+-Create a new folder called **Apache**
+-Extract the zip file to the newly created **Apache** folder
+
