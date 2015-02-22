@@ -52,8 +52,12 @@ You will need to accept the licence agreement for Java SDK 8 and the download th
 
 ![Java SDK](http://i.imgur.com/1SIOlDC.png)
 
+Download and run the file, leave all the settings alone, and wait for it to install. It will prompt you to either click **Next Steps** or **Close** when complete. **Close** it down and you're good to go.
+
 ##Estimote Cordova/PhoneGap plugin
 
 Follow [this link](https://github.com/evothings/phonegap-estimotebeacons) to the PhoneGap Estimote Plugin page on Github. Use the download link to the right of the page to download a zip file of the repository. 
 
 ![GitDL](http://i.imgur.com/b9iy7rg.png)
+
+For now all you need to do with this is extract it somewhere you will remember.
