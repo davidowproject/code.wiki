@@ -42,3 +42,12 @@ The progress window will let you know when its finished installing the 11 packag
 ![asdkDone](http://i.imgur.com/Qu3KkSm.png)
 
  You can close both windows now, Android SDK has been installed.
+
+##Java SDK
+
+Start by following this link: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+You will need to accept the licence agreement for Java SDK 8 and the download the proper version.
+
+![Java SDK](http://i.imgur.com/1SIOlDC.png)
+
