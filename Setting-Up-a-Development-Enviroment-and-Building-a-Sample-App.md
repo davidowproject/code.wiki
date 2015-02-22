@@ -1,4 +1,4 @@
-#Setting Up a Development Environment
+#Setting Up a Development Enviroment and Building a Sample App
 
 This guide will get you set up to develop your Cordova/Phone Gap app on Windows and deploy on Android. Development on OSX and deployment on iOS will not be covered. I don't have the time for that. 
 
