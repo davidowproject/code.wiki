@@ -84,7 +84,7 @@ We are going to set up the path variables now. If you followed the previous dire
 
 Open your start menu, search for 'path', and select 'Edit environment path variables for your account'.
 
-![Path](http://imgur.com/JUErViZ)
+![Path](http://i.imgur.com/JUErViZ.png)
 
 Add a **New User Variable**, name it **ANDROID_HOME** and give it a value of **C:\Program Files(x86)\Android\android-sdk**
 
@@ -114,4 +114,4 @@ Installing Cordova will make use of NPM and PowerShell.
 
 **BUILD SUCCESSFUL**
 
-You just built yourself a nice little Android app. The .apk file can be found inside of **platforms\android\ant-build** Go ahead and install it on your phone and test it out.
+You just built yourself a nice little Android app. The .apk file can be found inside of **.\phonegap-estimotebeacons-master\examples\beacon-finderplatforms\android\ant-build** Go ahead and install it on your phone and test it out.
