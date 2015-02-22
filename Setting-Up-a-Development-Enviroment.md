@@ -66,11 +66,32 @@ For now all you need to do with this is extract it somewhere you will remember.
 
 This one might be a little tricky.
 
--Download the apache-ant-1.9.4.zip file
--Navigate to your user folder
--Click on 'Organize' → 'Folder and Search Options' → 'View'.
--Check 'Show hidden files and folders'.
--Locate the folder called **AppData**
--Create a new folder called **Apache**
--Extract the zip file to the newly created **Apache** folder
+1. Download the apache-ant-1.9.4.zip file
 
+2. Navigate to your user folder
+
+3. Click on 'Organize' → 'Folder and Search Options' → 'View'
+
+4. Check 'Show hidden files and folders'
+
+5. Locate the folder called **AppData**
+
+6. Create a new folder called **Apache**
+
+7. Extract the zip file to the newly created **Apache** folder
+
+##Path Variables
+
+We are going to set up the path variables now. If you followed the previous directions correctly, and installed everything in the correct locations, this next bit should go smoothly.
+
+Open your start menu, search for 'path', and select 'Edit environment path variables for your account'.
+
+Add a **New User Variable**, name it **ANDROID_HOME** and give it a value of **C:\Program Files(x86)\Android\android-sdk**
+
+Add another **New User Variable**, name it **ANT_HOME** and give it a value of **C:\Users\<user>\AppData\Local\Apache\apache-ant-1.9.4**
+
+Now look down a section to the **System Variables** section. Scroll down the list until you find a variable called **Path**. Double click it to bring up the edit window. Add the following line to the end of the value:
+
+`C:\Users\<user>\AppData\Local\Android\android-sdk\tools;C:\Users\<user>\AppData\Local\Apache\apache-ant-1.9.4\bin`
+
+**BE SURE YOU HAVE REPLACED THE <USER> WITH THE NAME OF YOUR USER FOLDER**
