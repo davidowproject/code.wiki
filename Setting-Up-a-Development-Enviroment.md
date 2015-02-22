@@ -84,6 +84,8 @@ We are going to set up the path variables now. If you followed the previous dire
 
 Open your start menu, search for 'path', and select 'Edit environment path variables for your account'.
 
+![Path](http://imgur.com/JUErViZ)
+
 Add a **New User Variable**, name it **ANDROID_HOME** and give it a value of **C:\Program Files(x86)\Android\android-sdk**
 
 Add another **New User Variable**, name it **ANT_HOME** and give it a value of **C:\Users\<user>\AppData\Local\Apache\apache-ant-1.9.4**
