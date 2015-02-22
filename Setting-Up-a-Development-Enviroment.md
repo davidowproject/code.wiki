@@ -7,6 +7,7 @@ This guide will get you set up to develop your Cordova/Phone Gap app on Windows 
 You will need to download a few things before we getting going.
 
 [Estimote Plugin for PhoneGap](https://github.com/evothings/phonegap-estimotebeacons)
+(Don't worry, I'll help you download this one later on in the guide.)
 
 [Android SDK Tools](http://dl.google.com/android/installer_r24.0.2-windows.exe)
 
@@ -51,3 +52,8 @@ You will need to accept the licence agreement for Java SDK 8 and the download th
 
 ![Java SDK](http://i.imgur.com/1SIOlDC.png)
 
+##Estimote Cordova/PhoneGap plugin
+
+Follow [this link](https://github.com/evothings/phonegap-estimotebeacons) to the PhoneGap Estimote Plugin page on Github. Use the download link to the right of the page to download a zip file of the repository. 
+
+![GitDL](http://i.imgur.com/b9iy7rg.png)
