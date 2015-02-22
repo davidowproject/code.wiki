@@ -60,11 +60,9 @@ Follow [this link](https://github.com/evothings/phonegap-estimotebeacons) to the
 
 ![GitDL](http://i.imgur.com/b9iy7rg.png)
 
-For now all you need to do with this is extract it somewhere you will remember.
+Extract the file to your user folder. If you are familiar with navigating folders using CD in a CLI, then you can save it wherever you want. Otherwise, keep it in your user folder. 
 
 ##Apache Ant
-
-This one might be a little tricky.
 
 1. Download the apache-ant-1.9.4.zip file
 
@@ -92,6 +90,20 @@ Add another **New User Variable**, name it **ANT_HOME** and give it a value of *
 
 Now look down a section to the **System Variables** section. Scroll down the list until you find a variable called **Path**. Double click it to bring up the edit window. Add the following line to the end of the value:
 
-`C:\Users\<user>\AppData\Local\Android\android-sdk\tools;C:\Users\<user>\AppData\Local\Apache\apache-ant-1.9.4\bin`
+`C:\Program Files (x86)\Android\android-sdk\tools;C:\Users\<user>\AppData\Local\Apache\apache-ant-1.9.4\bin`
 
 **BE SURE YOU HAVE REPLACED THE <USER> WITH THE NAME OF YOUR USER FOLDER**
+
+After you have set all of the path variables, reboot your computer.
+
+##Cordova
+
+Installing Cordova will make use of NPM and PowerShell.
+
+1. Start by launching a PowerShell (PS) window. (Start -> Search "PowerShell" -> Windows PowerShell)
+
+2. Run the command `npm install -g cordova` This will install Cordova on your computer in a way that will allow you to use it on any project.
+
+3. Type `LS` You will get a list of all of the files and folders in your current directory, which should be your user folder. If you extracted the Cordova/PhoneGap Plugin correctly, you will see **phonegap-estimotebeacons-master** in the list. If not, make sure you extracted the github project to your user folder.
+
+4. Run the command `cd .\phonegap-estimotebeacons-master\examples\beacon-finder` This will change your location to the location of the app you will be making so that we can start setting up and building the app. If you are building 
