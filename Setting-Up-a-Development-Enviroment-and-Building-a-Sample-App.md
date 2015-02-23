@@ -94,8 +94,6 @@ Now look down a section to the **System Variables** section. Scroll down the lis
 
 `C:\Program Files (x86)\Android\android-sdk\tools;C:\Users\<user>\AppData\Local\Apache\apache-ant-1.9.4\bin`
 
-**BE SURE YOU HAVE REPLACED THE <USER> WITH THE NAME OF YOUR USER FOLDER**
-
 After you have set all of the path variables, reboot your computer.
 
 ##Cordova
