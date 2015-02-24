@@ -110,6 +110,8 @@ Installing Cordova will make use of NPM and PowerShell.
 
 5. Run the command `cordova platform add android` This will add the android platform to the project. If you get an error, make sure your path variables are correctly set. **If you did not install something in the location mentioned in the path, change the path location so that it matches your install location.** 
 
+6. Finally, run the command `cordova build` This will build the app and create an .apk file that you can install on your phone.
+
 **BUILD SUCCESSFUL**
 
 You just built yourself a nice little Android app. The .apk file can be found inside of **.\phonegap-estimotebeacons-master\examples\beacon-finderplatforms\android\ant-build** Go ahead and install it on your phone and test it out.
