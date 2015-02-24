@@ -106,7 +106,7 @@ Installing Cordova will make use of NPM and PowerShell.
 
 3. Type `LS` You will get a list of all of the files and folders in your current directory, which should be your user folder. If you extracted the Cordova/PhoneGap Plugin correctly, you will see **phonegap-estimotebeacons-master** in the list. If not, make sure you extracted the github project to your user folder.
 
-4. Run the command `cd .\phonegap-estimotebeacons-master\examples\beacon-finder` This will change your location to the location of the app you will be making so that we can start setting up and building the app. If you are building 
+4. Run the command `cd .\phonegap-estimotebeacons-master\examples\beacon-finder` This will change your location to the location of the app you will be making so that we can start setting up and building the app.
 
 5. Run the command `cordova platform add android` This will add the android platform to the project. If you get an error, make sure your path variables are correctly set. **If you did not install something in the location mentioned in the path, change the path location so that it matches your install location.** 
 
