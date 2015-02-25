@@ -114,4 +114,4 @@ Installing Cordova will make use of NPM and PowerShell.
 
 **BUILD SUCCESSFUL**
 
-You just built yourself a nice little Android app. The .apk file can be found inside of **.\phonegap-estimotebeacons-master\examples\beacon-finderplatforms\android\ant-build** Go ahead and install it on your phone and test it out.
+You just built yourself a nice little Android app. The .apk file can be found inside of **.\phonegap-estimotebeacons-master\examples\beacon-finder\platforms\android\ant-build** Go ahead and install it on your phone and test it out.
