@@ -24,3 +24,14 @@ You do not need to include the DOCTYPE tag, or the HTML, HEAD, and BODY tags. Th
 #Creating a New Controller
 
 Don't worry about this right now I'll write it later.
+
+#Creating the Route to Your Page
+The next thing that you need to do is set up a route for your page. 
+
+1. Navigate to the `app.js` file inside of the **js** folder. 
+2. Refer to the comments for creating a new route.
+
+#Creating a Link to Your Page
+Links are still done using anchor tags, however you no longer specify an html file. Instead you use the hash that you used when adding your route. You can use the two links in the header as an example. Notice how the text inside the `href` property is the same as whats in the route definition. 
+
+**NOTE:** All links are prefixed with **#**. You do not have to add the **#** when you define your route.
